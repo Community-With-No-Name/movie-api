@@ -20,7 +20,7 @@
     "typescript": "^4.9.4"
   },
   "scripts": {
-    "start": "nodemon build/server.js",
-    "dev": "nodemon server.ts"
+    "start": "node init && nodemon build/server.js",
+    "dev": "node init && nodemon server.ts"
   }
 }
